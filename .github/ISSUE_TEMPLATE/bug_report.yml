@@ -1,0 +1,54 @@
+name: Bug report
+description: Report a reproducible problem in a goDan Tech project.
+title: "[Bug]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before submitting, search for an existing report. Do not include passwords, access tokens, or private data. For security vulnerabilities, use the private process in SECURITY.md instead.
+  - type: input
+    id: project
+    attributes:
+      label: Project
+      description: Which repository and feature are affected?
+      placeholder: Repository name and feature
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Include a release, tag, or commit if known.
+    validations:
+      required: false
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Provide the smallest set of steps that reproduces the problem.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and relevant logs
+      description: Include operating system and relevant versions. Redact secrets and personal data.
+    validations:
+      required: false
